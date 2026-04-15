@@ -2,7 +2,7 @@ Images du Gyropode :
 
 Vu de 3/4 : 
 
-<img width="600" height="500" alt="1" src="https://github.com/user-attachments/assets/d47133f5-c805-411a-8366-357653aac6d5" />
+<img width="700" height="500" alt="1" src="https://github.com/user-attachments/assets/d47133f5-c805-411a-8366-357653aac6d5" />
 
 Vu du dessus : 
 
