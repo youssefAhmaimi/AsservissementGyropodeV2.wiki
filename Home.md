@@ -10,4 +10,4 @@ Vu du dessus :
 
 Image de l'interface Bluetooth : 
 
-<img width="800" height="500" alt="3" src="https://github.com/user-attachments/assets/bffcb68a-4e6a-4191-a6ac-36d0e0ce96e6" />
+<img width="950" height="500" alt="3" src="https://github.com/user-attachments/assets/bffcb68a-4e6a-4191-a6ac-36d0e0ce96e6" />
