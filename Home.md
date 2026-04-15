@@ -6,7 +6,7 @@ Vu de 3/4 :
 
 Vu du dessus : 
 
-<img width="600" height="500" alt="2" src="https://github.com/user-attachments/assets/4ae61a17-3e25-41a1-aa3b-70e541d4c233" />
+<img width="700" height="500" alt="2" src="https://github.com/user-attachments/assets/4ae61a17-3e25-41a1-aa3b-70e541d4c233" />
 
 Image de l'interface Bluetooth : 
 
